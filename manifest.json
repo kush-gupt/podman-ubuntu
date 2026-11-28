@@ -52,6 +52,12 @@
       },
       "7.0.0~git20261123.9f6a0c2": {
         "packaging_sha": "f515e62af9b2ec0e7b3b0bb894218420e75e"
+      },
+      "5.8.11": {
+        "packaging_sha": "f515e62af9b2ec0e7b3b0bb894218420e75e"
+      },
+      "6.2.1": {
+        "packaging_sha": "f515e62af9b2ec0e7b3b0bb894218420e75e"
       }
     },
     "containers-common": {
@@ -77,6 +83,9 @@
       },
       "20261111": {
         "packaging_sha": "e5738bd60f51ec0e7b3b0bb894218420e75e"
+      },
+      "20261124": {
+        "packaging_sha": "e5738bd60f51ec0e7b3b0bb894218420e75e"
       }
     },
     "aardvark-dns": {
@@ -101,6 +110,9 @@
       },
       "1.21": {
         "packaging_sha": "348de0cd2170ec0e7b3b0bb84f30cdc2f9ab"
+      },
+      "1.31": {
+        "packaging_sha": "348de0cd2170ec0e7b3b0bb894218420e75e"
       }
     },
     "podman-suite": {
@@ -126,6 +138,12 @@
         "packaging_sha": "361a5c6f9711ec0e7b3b0bb894218420e75e"
       },
       "6.2.0": {
+        "packaging_sha": "361a5c6f9711ec0e7b3b0bb894218420e75e"
+      },
+      "5.8.11": {
+        "packaging_sha": "361a5c6f9711ec0e7b3b0bb894218420e75e"
+      },
+      "6.2.1": {
         "packaging_sha": "361a5c6f9711ec0e7b3b0bb894218420e75e"
       }
     },

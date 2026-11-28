@@ -5,35 +5,35 @@ Origin: podman-ubuntu
 Label: podman-ubuntu
 Suite: stable-2204
 Codename: stable-2204
-Date: Mon, 23 Nov 2026 14:21:00 UTC
+Date: Sat, 28 Nov 2026 20:22:36 UTC
 Architectures: amd64 arm64
 Components: main
 Description: podman-ubuntu stable track for Ubuntu 22.04
 MD5Sum:
- e23ed34c211f1ffb7c9fa2a3d6f9da96 5911 main/binary-amd64/Packages
- 966779cadca365b640f4fa4853c8c827 2237 main/binary-amd64/Packages.gz
+ 04935e18c22e47ae807958ca1c57d6ce 5907 main/binary-amd64/Packages
+ fee6fe4878097f459dc3d332747ea6e0 2239 main/binary-amd64/Packages.gz
  fa0c20f0ac359e9b2766622df8bd6d25 157 main/binary-amd64/Release
- d9360f64bb071bb1b826f476d9df6f2d 5910 main/binary-arm64/Packages
- 20c522e1cfdb13ba6ac57936fa09b2d0 2235 main/binary-arm64/Packages.gz
+ 38f0a2c236e7267672df6280afe74785 5906 main/binary-arm64/Packages
+ b6b0d61030d905c9e72ed061df9c949b 2237 main/binary-arm64/Packages.gz
  6a2daa69724819dd3cd450219f3126b2 157 main/binary-arm64/Release
 SHA1:
- c75a01af4292e77494a302c7447c8a7947126c82 5911 main/binary-amd64/Packages
- da72dced20065e19c81a92327aeea42183fce4fe 2237 main/binary-amd64/Packages.gz
+ 323470e40cc4111a2de39480c537b73df7155275 5907 main/binary-amd64/Packages
+ f91c5e015ea1c2be3b36d751ed31c997d074ddab 2239 main/binary-amd64/Packages.gz
  3bfba7b7722a054b637ddc464d6b19b90b8edd3a 157 main/binary-amd64/Release
- 61ed662f354ab98e6fe547b26b4b8148e6deb031 5910 main/binary-arm64/Packages
- c127d926f4bc260855284871f34e9994cca0d5e2 2235 main/binary-arm64/Packages.gz
+ 79e51b09da986454d98a799c72ebcdc283fe32c9 5906 main/binary-arm64/Packages
+ 3ce9d5493a30c73143522cb95de3dd10d0568a86 2237 main/binary-arm64/Packages.gz
  372e33a48ede7bd089f32cbe08d6571cd0b752e0 157 main/binary-arm64/Release
 SHA256:
- 0ade43faf230cf0ceb1d6c8870f2c081e2ef0e4c0010018b07ff8b920969ccf8 5911 main/binary-amd64/Packages
- f70616173732b43b9197a08c11278854578bf53c1d730c9b31e552d55ea81b01 2237 main/binary-amd64/Packages.gz
+ 728016dfbee59cdbcda2cf126f341435b8f99349a2179cfb7c38affc05053746 5907 main/binary-amd64/Packages
+ 0488f826fb7fa12f52b3ba093bc29a36e5640ecd42d22fc3f7e75abb5ef1ed4c 2239 main/binary-amd64/Packages.gz
  f732abaed7131a1dbcad9db21916b0bcfc3f7e989199a0d0e90c3c40b6b963a4 157 main/binary-amd64/Release
- 7f774f327cdf4a8c66766e6701ccb31dd1eda9ab794d5e9d37d339ae64e854f1 5910 main/binary-arm64/Packages
- 866c73c730620be341d088e08907ff3b06a17330330ec5553a5d14232361437b 2235 main/binary-arm64/Packages.gz
+ 23c594a43f7c796f364fb503116483b19b7a54fb2352d3e90e747fa3339e868d 5906 main/binary-arm64/Packages
+ 7dd24bfba22ec2cd963b85aa29017d8a9eaad34513e416a2f74db8bfbc72afec 2237 main/binary-arm64/Packages.gz
  c34e7cdf11a9c449a7f8f0ffa66892cf06438ed576d1c58288d368997d9d2098 157 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRMWXZoE312/GJdSRF8516xqrdYEwUCawRLzAAKCRB8516xqrdY
-E0J8AQD6/r6hDvSoZRMMqFTp0ZHq693vX4yA3rqqxld+22HU5wEAvGWSskTgL4/P
-ck8WBJHpSrc8QfaYLKKdBOppDOf9xw0=
-=AIWU
+iHUEARYKAB0WIQRMWXZoE312/GJdSRF8516xqrdYEwUCaws4DAAKCRB8516xqrdY
+EyjoAQCdfVqQKYMpCUK9PTAwJMGG7engifPZ1S44D2RQ+KlvvwEAmWodgN7K0rVU
+r6genI911gbKtilO8rsfyFKbhShu9AM=
+=WMfk
 -----END PGP SIGNATURE-----

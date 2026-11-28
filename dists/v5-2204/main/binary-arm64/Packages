@@ -52,18 +52,18 @@ Description: shared configuration for the containers ecosystem
  storage.conf, seccomp.json) shared by Podman, Buildah, and Skopeo.
 
 Package: crun
-Version: 1.30.1-1~jammy
+Version: 1.31-1~jammy
 Architecture: arm64
 Maintainer: Kush Gupta <kushalgupta@gmail.com>
-Installed-Size: 2423
+Installed-Size: 2590
 Depends: libc6 (>= 2.34), libcap2 (>= 1:2.10), libjson-c5 (>= 0.15), libseccomp2 (>= 2.3.0), libsystemd0 (>= 246)
 Priority: optional
 Section: admin
-Filename: pool/main/c/crun/crun_1.30.1-1~jammy_arm64.deb
-Size: 526112
-SHA256: d8b87ac02b5ef4388de53cb63c1d3c26807dd4710592f9abcbbab7a256752dbb
-SHA1: aa43031475af90d9d4aec7acc204c936789d1120
-MD5sum: 5586ba94afe7a1fc710e02124f9efb65
+Filename: pool/main/c/crun/crun_1.31-1~jammy_arm64.deb
+Size: 569554
+SHA256: d25f8827dadeba5032c4f25461b7ff4b7604c6476936f7ff7236bcc96cae6430
+SHA1: 513ea282d61f9dda96a7f6e1434eed36603c8f9a
+MD5sum: 93a82382c91f961deaeee3f6a81681ea
 Description: fast and lightweight OCI runtime written in C
  crun is a fast and low-memory-footprint OCI container runtime, fully
  written in C. It is the default runtime used by the podman-ubuntu stack.
@@ -86,37 +86,37 @@ Description: OCI container network stack
  replacing CNI. Required by Podman 6.
 
 Package: passt
-Version: 20261111-1~jammy
+Version: 20261124-1~jammy
 Architecture: arm64
 Maintainer: Kush Gupta <kushalgupta@gmail.com>
-Installed-Size: 441
+Installed-Size: 445
 Depends: libc6 (>= 2.34)
 Priority: optional
 Section: admin
-Filename: pool/main/p/passt/passt_20261111-1~jammy_arm64.deb
-Size: 186144
-SHA256: 6f0dadb1215c1be4117ca6a29b4435d10205bd1c187c1b063c94042fbc746df1
-SHA1: d8dc857bdd20f717cc79b3b2caf55166e38c14be
-MD5sum: 98a2fad4b0465256ce698d7e614e355b
+Filename: pool/main/p/passt/passt_20261124-1~jammy_arm64.deb
+Size: 188560
+SHA256: b1a0f07c6bb8de5fea19513469feb0e2dd6cecd959c6b9fa28ad702fa62f28b1
+SHA1: ae0c6329e0290b7e617868758ef35f28a5ef5bb7
+MD5sum: e6688f9442d336e88bb64338d0c7f5a0
 Description: user-mode networking daemons for rootless containers
  passt and pasta provide user-mode networking for rootless containers and
  virtual machines. pasta is the default rootless networking backend for
  Podman 6, replacing slirp4netns.
 
 Package: podman
-Version: 5.8.10-1~jammy
+Version: 5.8.11-1~jammy
 Architecture: arm64
 Maintainer: Kush Gupta <kushalgupta@gmail.com>
-Installed-Size: 72017
+Installed-Size: 72025
 Depends: libc6 (>= 2.34), libgpgme11 (>= 1.5.0), libseccomp2 (>= 2.5.0), conmon (>= 2.0), crun | runc, netavark
 Recommends: containers-common
 Priority: optional
 Section: admin
-Filename: pool/main/p/podman/podman_5.8.10-1~jammy_arm64.deb
-Size: 21750644
-SHA256: c23beb9168c26c259386b5b841e1ca1fb7a79d2a42e3d35168acbfbecb01ca97
-SHA1: cd94c885a0f0c66840ec0d509050aced0c47dd9c
-MD5sum: cccc5074c83313d9971164a4fdfd636e
+Filename: pool/main/p/podman/podman_5.8.11-1~jammy_arm64.deb
+Size: 21753830
+SHA256: 6480f384fba1377e65eec567992b5cf4c11cd6a00fbdd98ffd9731bd7fa8e22e
+SHA1: 55c3f51c514063c7b4c5392bb5789cc1c576d127
+MD5sum: f6f81eacbdfc908570b74fb37ef6e0ac
 Description: daemonless container engine for managing OCI containers
  Podman manages pods, containers, and container images without requiring a
  central daemon. It provides a Docker-compatible command line interface and
@@ -127,18 +127,18 @@ Description: daemonless container engine for managing OCI containers
  it to Debian/Ubuntu proper.
 
 Package: podman-suite
-Version: 5.8.10-1~jammy
+Version: 5.8.11-1~jammy
 Architecture: all
 Maintainer: Kush Gupta <kushalgupta@gmail.com>
 Installed-Size: 9
-Depends: podman (= 5.8.10-1~jammy), conmon (>= 2.1.13-1~jammy), crun (>= 1.21-1~jammy), netavark (>= 1.16.0-1~jammy), aardvark-dns (>= 1.16.0-1~jammy), passt (>= 20260925-1~jammy), containers-common (>= 0.67.2-1~jammy)
+Depends: podman (= 5.8.11-1~jammy), conmon (>= 2.1.13-1~jammy), crun (>= 1.21-1~jammy), netavark (>= 1.16.0-1~jammy), aardvark-dns (>= 1.16.0-1~jammy), passt (>= 20260925-1~jammy), containers-common (>= 0.67.2-1~jammy)
 Priority: optional
 Section: admin
-Filename: pool/main/p/podman-suite/podman-suite_5.8.10-1~jammy_all.deb
+Filename: pool/main/p/podman-suite/podman-suite_5.8.11-1~jammy_all.deb
 Size: 2008
-SHA256: 73b2491f248fd2609735cb8e95f9d135846f61f3b953fc604773bddff3754c98
-SHA1: 078cd64bd9b83372034dd18b22e4c748437d1adc
-MD5sum: 9b3f33833e2d11c517c837a3e2dd2543
+SHA256: b6bb622b62319cd9235335665e3cc9f3eeb53cdb2cddc6274124d202e8689a53
+SHA1: 7de254e0d2c7095215925b9cdaf99a555ea37424
+MD5sum: 94659d87c848140785b2a186f78efdcc
 Description: complete Podman container stack
  Meta-package pulling in the full podman-ubuntu stack at one consistent
  version set: podman plus its runtime, networking, and configuration

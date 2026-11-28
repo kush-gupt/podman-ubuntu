@@ -52,18 +52,18 @@ Description: shared configuration for the containers ecosystem
  storage.conf, seccomp.json) shared by Podman, Buildah, and Skopeo.
 
 Package: crun
-Version: 1.30.1-1~resolute
+Version: 1.31-1~resolute
 Architecture: arm64
 Maintainer: Kush Gupta <kushalgupta@gmail.com>
-Installed-Size: 2287
-Depends: libc6 (>= 2.38), libcap2 (>= 1:2.10), libjson-c5 (>= 0.15), libseccomp2 (>= 2.3.0), libsystemd0 (>= 246)
+Installed-Size: 2413
+Depends: libc6 (>= 2.38), libcap2 (>= 1:2.10), libjson-c5 (>= 0.15), libseccomp2 (>= 2.6.0), libsystemd0 (>= 246)
 Priority: optional
 Section: admin
-Filename: pool/main/c/crun/crun_1.30.1-1~resolute_arm64.deb
-Size: 508262
-SHA256: e7a8f2b69b719b5b30acdf658ee1a65ef097eba800c9687298e6272b13a70bcd
-SHA1: 0d136204bc7dd2ef9827c26cf8672ea2cce5551b
-MD5sum: 242945293e24f5b97bd73f99cb10a7ad
+Filename: pool/main/c/crun/crun_1.31-1~resolute_arm64.deb
+Size: 549250
+SHA256: 9905300b9ee31f1d251be18654bf3e30ec38609f1b5a1a0846c9a4f440bcf1be
+SHA1: 5dc24117e0856c0d1bbf0559e144c40548f58ec6
+MD5sum: 755dbc08866daf9a228915f0ff3936c5
 Description: fast and lightweight OCI runtime written in C
  crun is a fast and low-memory-footprint OCI container runtime, fully
  written in C. It is the default runtime used by the podman-ubuntu stack.
@@ -86,25 +86,25 @@ Description: OCI container network stack
  replacing CNI. Required by Podman 6.
 
 Package: passt
-Version: 20261111-1~resolute
+Version: 20261124-1~resolute
 Architecture: arm64
 Maintainer: Kush Gupta <kushalgupta@gmail.com>
 Installed-Size: 579
 Depends: libc6 (>= 2.42)
 Priority: optional
 Section: admin
-Filename: pool/main/p/passt/passt_20261111-1~resolute_arm64.deb
-Size: 183828
-SHA256: 3679750b492a5c2632f72b6cb1e007da8dfc197d7d3a0fb3820eca27b358a1e2
-SHA1: e88253cbd283d01a63a9abc38c8e1daedc80baba
-MD5sum: 8eeb775f03cc17c68058af6a6fdbf4e2
+Filename: pool/main/p/passt/passt_20261124-1~resolute_arm64.deb
+Size: 186136
+SHA256: 9d20604e58004238aa7f0c7154e1a2e2f7bf5d4927465c96e0c5d4cbe9bd2778
+SHA1: 2007f27dd8a8732e432ae925ec599bd0f698d445
+MD5sum: b810a33116323490541b56ea683fd9ef
 Description: user-mode networking daemons for rootless containers
  passt and pasta provide user-mode networking for rootless containers and
  virtual machines. pasta is the default rootless networking backend for
  Podman 6, replacing slirp4netns.
 
 Package: podman
-Version: 5.8.10-1~resolute
+Version: 5.8.11-1~resolute
 Architecture: arm64
 Maintainer: Kush Gupta <kushalgupta@gmail.com>
 Installed-Size: 72137
@@ -112,11 +112,11 @@ Depends: libc6 (>= 2.38), libgpgme45 (>= 1.23.2), libseccomp2 (>= 2.6.0), conmon
 Recommends: containers-common
 Priority: optional
 Section: admin
-Filename: pool/main/p/podman/podman_5.8.10-1~resolute_arm64.deb
-Size: 21705500
-SHA256: f2caf73210a1b6f4a79287b8742c06105bdb1606597d0aed918a0efd838dfe91
-SHA1: 1d76e948c838fb704d53f15d1fba36f02233d5dd
-MD5sum: bff8ddff1d1e3a03a71d1483163d3c8d
+Filename: pool/main/p/podman/podman_5.8.11-1~resolute_arm64.deb
+Size: 21714052
+SHA256: 44d0b12feee285cc770a2e9625f8d8aa325b635de7b4867d39153be7f6b314b5
+SHA1: 067eba6425ed58bec90ea179fe1340b018246a6a
+MD5sum: 161bf833a64273c7e3afad1c24e79ee6
 Description: daemonless container engine for managing OCI containers
  Podman manages pods, containers, and container images without requiring a
  central daemon. It provides a Docker-compatible command line interface and
@@ -127,18 +127,18 @@ Description: daemonless container engine for managing OCI containers
  it to Debian/Ubuntu proper.
 
 Package: podman-suite
-Version: 5.8.10-1~resolute
+Version: 5.8.11-1~resolute
 Architecture: all
 Maintainer: Kush Gupta <kushalgupta@gmail.com>
 Installed-Size: 9
-Depends: podman (= 5.8.10-1~resolute), conmon (>= 2.1.13-1~resolute), crun (>= 1.21-1~resolute), netavark (>= 1.16.0-1~resolute), aardvark-dns (>= 1.16.0-1~resolute), passt (>= 20260925-1~resolute), containers-common (>= 0.67.2-1~resolute)
+Depends: podman (= 5.8.11-1~resolute), conmon (>= 2.1.13-1~resolute), crun (>= 1.21-1~resolute), netavark (>= 1.16.0-1~resolute), aardvark-dns (>= 1.16.0-1~resolute), passt (>= 20260925-1~resolute), containers-common (>= 0.67.2-1~resolute)
 Priority: optional
 Section: admin
-Filename: pool/main/p/podman-suite/podman-suite_5.8.10-1~resolute_all.deb
-Size: 2018
-SHA256: c74a349a319dad88b430a686c3057ae748be3bcd43f746ab6c0ad5e7e84b3ac7
-SHA1: a7c14ae9de6f446eca45b9b64073a030466dadbf
-MD5sum: b18d24a02050e6d8fb4153fd5fa67e76
+Filename: pool/main/p/podman-suite/podman-suite_5.8.11-1~resolute_all.deb
+Size: 2016
+SHA256: 9ca90590cdd7c6538866eb02e9a883bae4dd1164142ac43a1845297973da9988
+SHA1: ebe20849f5035884674f08d628ebeb3f4497ecd0
+MD5sum: 0c69ea35a5dec218a4573f883a0fff6b
 Description: complete Podman container stack
  Meta-package pulling in the full podman-ubuntu stack at one consistent
  version set: podman plus its runtime, networking, and configuration

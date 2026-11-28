@@ -52,18 +52,18 @@ Description: shared configuration for the containers ecosystem
  storage.conf, seccomp.json) shared by Podman, Buildah, and Skopeo.
 
 Package: crun
-Version: 1.30.1-1~noble
+Version: 1.31-1~noble
 Architecture: amd64
 Maintainer: Kush Gupta <kushalgupta@gmail.com>
-Installed-Size: 2149
+Installed-Size: 2307
 Depends: libc6 (>= 2.38), libcap2 (>= 1:2.10), libjson-c5 (>= 0.15), libseccomp2 (>= 2.3.0), libsystemd0 (>= 246)
 Priority: optional
 Section: admin
-Filename: pool/main/c/crun/crun_1.30.1-1~noble_amd64.deb
-Size: 499176
-SHA256: 0bd3b4089aaccda958f49f5348e20da09f9f330c4f88b25272cedfe1e33d779c
-SHA1: 2191ecd3945f46af4255a3452f615e845dce6705
-MD5sum: 63a51de69eb4fb124b669ed348e3a505
+Filename: pool/main/c/crun/crun_1.31-1~noble_amd64.deb
+Size: 541246
+SHA256: 3534a99756828b6ff8bd5f988d2b02a340181899bc9b49895942657ed85c18cc
+SHA1: b799dbfb9a5f75c5da5d66115e061642f16c0aae
+MD5sum: 6aacb2dbb7a07e1a674112109e4a7503
 Description: fast and lightweight OCI runtime written in C
  crun is a fast and low-memory-footprint OCI container runtime, fully
  written in C. It is the default runtime used by the podman-ubuntu stack.
@@ -86,37 +86,37 @@ Description: OCI container network stack
  replacing CNI. Required by Podman 6.
 
 Package: passt
-Version: 20261111-1~noble
+Version: 20261124-1~noble
 Architecture: amd64
 Maintainer: Kush Gupta <kushalgupta@gmail.com>
-Installed-Size: 942
+Installed-Size: 955
 Depends: libc6 (>= 2.38)
 Priority: optional
 Section: admin
-Filename: pool/main/p/passt/passt_20261111-1~noble_amd64.deb
-Size: 377476
-SHA256: 45463b142328a3bb4f180bacd4e02bb7ec08e910302aa9bab16b5cfee1973571
-SHA1: 916142b97186caa47543f4428ce6359ee86980bb
-MD5sum: df7a543879444f07bae54bdbcc11145c
+Filename: pool/main/p/passt/passt_20261124-1~noble_amd64.deb
+Size: 383452
+SHA256: 1af512cbf0d45551168d69a78ca49e77240aeb703b27a9a63e6c40ab3a1eb9a4
+SHA1: 4ddb60598291eb1693e2fdd16f871ff5cb82c5ba
+MD5sum: 72a3ab60c01d75ded487611b4685c5ef
 Description: user-mode networking daemons for rootless containers
  passt and pasta provide user-mode networking for rootless containers and
  virtual machines. pasta is the default rootless networking backend for
  Podman 6, replacing slirp4netns.
 
 Package: podman
-Version: 5.8.10-1~noble
+Version: 5.8.11-1~noble
 Architecture: amd64
 Maintainer: Kush Gupta <kushalgupta@gmail.com>
-Installed-Size: 78013
+Installed-Size: 78029
 Depends: libc6 (>= 2.38), libgpgme11t64 (>= 1.5.0), libseccomp2 (>= 2.5.0), conmon (>= 2.0), crun | runc, netavark
 Recommends: containers-common
 Priority: optional
 Section: admin
-Filename: pool/main/p/podman/podman_5.8.10-1~noble_amd64.deb
-Size: 24381556
-SHA256: 3eacdd5be1ae34b95a8a4494790abcaff21680f0d67c73b48ad6918695699c87
-SHA1: 445fae9ea6e3237d491138296d43de5b46f064f3
-MD5sum: 9b4aca96325ceaccb74f34d22ec0f0f6
+Filename: pool/main/p/podman/podman_5.8.11-1~noble_amd64.deb
+Size: 24389042
+SHA256: 1e13baec78247395a76cfaa025b298c86e20ee35d336237e0155f2588f0072d8
+SHA1: f7502cda3489c8c0af8e31e464c2bd555a7808ac
+MD5sum: 51cf0316f9240e6334749c11da78c3a6
 Description: daemonless container engine for managing OCI containers
  Podman manages pods, containers, and container images without requiring a
  central daemon. It provides a Docker-compatible command line interface and
@@ -127,18 +127,18 @@ Description: daemonless container engine for managing OCI containers
  it to Debian/Ubuntu proper.
 
 Package: podman-suite
-Version: 5.8.10-1~noble
+Version: 5.8.11-1~noble
 Architecture: all
 Maintainer: Kush Gupta <kushalgupta@gmail.com>
 Installed-Size: 9
-Depends: podman (= 5.8.10-1~noble), conmon (>= 2.1.13-1~noble), crun (>= 1.21-1~noble), netavark (>= 1.16.0-1~noble), aardvark-dns (>= 1.16.0-1~noble), passt (>= 20260925-1~noble), containers-common (>= 0.67.2-1~noble)
+Depends: podman (= 5.8.11-1~noble), conmon (>= 2.1.13-1~noble), crun (>= 1.21-1~noble), netavark (>= 1.16.0-1~noble), aardvark-dns (>= 1.16.0-1~noble), passt (>= 20260925-1~noble), containers-common (>= 0.67.2-1~noble)
 Priority: optional
 Section: admin
-Filename: pool/main/p/podman-suite/podman-suite_5.8.10-1~noble_all.deb
-Size: 2014
-SHA256: 7fd3ef289ed5740413f2941059c9ad492a21f3970a197e7abd2c9bc2ada911de
-SHA1: 12247029edf86ac6d2df77fdfdb7ae6851959441
-MD5sum: 4f6f7eb32b2c204db8dbb42759b10f2b
+Filename: pool/main/p/podman-suite/podman-suite_5.8.11-1~noble_all.deb
+Size: 2008
+SHA256: b01f1ff729837bea0f7d8abc979d87a85cf035046d7d6e0f7419c9ef1e92aaae
+SHA1: b44f4dba73282932a0012d89f866eee93595a3c0
+MD5sum: 13d3be5908cd1fee0125d6cc18363af6
 Description: complete Podman container stack
  Meta-package pulling in the full podman-ubuntu stack at one consistent
  version set: podman plus its runtime, networking, and configuration
