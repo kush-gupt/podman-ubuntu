@@ -86,18 +86,18 @@ Description: OCI container network stack
  replacing CNI. Required by Podman 6.
 
 Package: passt
-Version: 20261124-1~stonking
+Version: 20261127-1~stonking
 Architecture: amd64
 Maintainer: Kush Gupta <kushalgupta@gmail.com>
-Installed-Size: 964
+Installed-Size: 968
 Depends: libc6 (>= 2.42)
 Priority: optional
 Section: admin
-Filename: pool/main/p/passt/passt_20261124-1~stonking_amd64.deb
-Size: 387112
-SHA256: 3044374dc6cf1590c59f93d9806ded974ca966c208214e5612a39c1c50c38203
-SHA1: 4ac336b82960d42f2611c099491ad639e0534973
-MD5sum: 2ef71d2dec78b7d31ee51aa8fd9b12cf
+Filename: pool/main/p/passt/passt_20261127-1~stonking_amd64.deb
+Size: 387706
+SHA256: 91cf59bed2f99ecd111a0561d2067a75aed1df6b0cdfc68f3f90d13ef74009c9
+SHA1: 367408be1fbf3e6543bbea269dd3b06a9a105101
+MD5sum: f279c1d979ea6aea58d32254791cbdf3
 Description: user-mode networking daemons for rootless containers
  passt and pasta provide user-mode networking for rootless containers and
  virtual machines. pasta is the default rootless networking backend for

@@ -86,18 +86,18 @@ Description: OCI container network stack
  replacing CNI. Required by Podman 6.
 
 Package: passt
-Version: 20261124-1~jammy
+Version: 20261127-1~jammy
 Architecture: arm64
 Maintainer: Kush Gupta <kushalgupta@gmail.com>
 Installed-Size: 445
 Depends: libc6 (>= 2.34)
 Priority: optional
 Section: admin
-Filename: pool/main/p/passt/passt_20261124-1~jammy_arm64.deb
-Size: 188560
-SHA256: b1a0f07c6bb8de5fea19513469feb0e2dd6cecd959c6b9fa28ad702fa62f28b1
-SHA1: ae0c6329e0290b7e617868758ef35f28a5ef5bb7
-MD5sum: e6688f9442d336e88bb64338d0c7f5a0
+Filename: pool/main/p/passt/passt_20261127-1~jammy_arm64.deb
+Size: 188934
+SHA256: 66cf672f3616f7cffd4c7c52412b6317357551a570dfdef85ef152a217022a02
+SHA1: 271ffbcb36707e2e8edf36132a73e4f7ac85c1f3
+MD5sum: 51bfeb6be684d6f237655bd1a1e21df5
 Description: user-mode networking daemons for rootless containers
  passt and pasta provide user-mode networking for rootless containers and
  virtual machines. pasta is the default rootless networking backend for

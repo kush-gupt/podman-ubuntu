@@ -5,7 +5,7 @@ Origin: podman-ubuntu
 Label: podman-ubuntu
 Suite: nightly-2204
 Codename: nightly-2204
-Date: Sat, 28 Nov 2026 20:22:36 UTC
+Date: Sun, 29 Nov 2026 03:00:50 UTC
 Architectures: amd64 arm64
 Components: main
 Description: podman-ubuntu nightly track for Ubuntu 22.04
@@ -32,8 +32,8 @@ SHA256:
  3d9343347b6e0a24c2289ef83dbc900fe1f0196d4fe918ee81a40a3d1220582b 159 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRMWXZoE312/GJdSRF8516xqrdYEwUCaws4DAAKCRB8516xqrdY
-E0rOAP9me4FRDxF875FrBqoMHMDP/Bt9IWfuulGkiZVH0vUOqQEAhR6TJ89nOOpe
-dpHrlNVhSfS1W0ty646bmb1ubHSmxAY=
-=VLbL
+iHUEARYKAB0WIQRMWXZoE312/GJdSRF8516xqrdYEwUCawuVYgAKCRB8516xqrdY
+E5kTAQDu8/SaDrB3p6SZF+qVL0mk7Tyjg36sdDwTRzJspV7nkwEArp4gck7/Z6y3
+I+EJh88lpe4BdlDV/32XkrSEqYWH+gU=
+=arYu
 -----END PGP SIGNATURE-----
