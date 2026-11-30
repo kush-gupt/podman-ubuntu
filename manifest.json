@@ -58,6 +58,9 @@
       },
       "6.2.1": {
         "packaging_sha": "f515e62af9b2ec0e7b3b0bb894218420e75e"
+      },
+      "7.0.0~git20261130.4ad7ed5": {
+        "packaging_sha": "f515e62af9b2ec0e7b3b0bb894218420e75e"
       }
     },
     "containers-common": {

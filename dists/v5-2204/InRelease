@@ -5,7 +5,7 @@ Origin: podman-ubuntu
 Label: podman-ubuntu
 Suite: v5-2204
 Codename: v5-2204
-Date: Sun, 29 Nov 2026 03:00:50 UTC
+Date: Mon, 30 Nov 2026 15:22:46 UTC
 Architectures: amd64 arm64
 Components: main
 Description: podman-ubuntu v5 track for Ubuntu 22.04
@@ -32,8 +32,8 @@ SHA256:
  1cbe21218033cdc228b83e957cc75fecf3474be9c87b987f8a52204ed14806a3 149 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRMWXZoE312/GJdSRF8516xqrdYEwUCawuVYgAKCRB8516xqrdY
-E26WAQDposG/UbdrBZU+386bTp90ZC6kzEOp6JdwKH/0Q3ML0gEAr1GubYcs7HrS
-Y3HR404Jre5jvMZSC2jhmDbG808a3wc=
-=+aHA
+iHUEARYKAB0WIQRMWXZoE312/GJdSRF8516xqrdYEwUCaw2UxgAKCRB8516xqrdY
+E4wBAPkBz4F7XosQeWqyC7qW8jYP7CdRXlHqADG1UcE5wyj3TwEApudZD1qPIs8A
+cvVdzzfVtVFcrEHfnLl9fWiAKKP2jwk=
+=zRAE
 -----END PGP SIGNATURE-----

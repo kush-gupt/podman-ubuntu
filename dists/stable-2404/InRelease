@@ -5,7 +5,7 @@ Origin: podman-ubuntu
 Label: podman-ubuntu
 Suite: stable-2404
 Codename: stable-2404
-Date: Sun, 29 Nov 2026 03:00:50 UTC
+Date: Mon, 30 Nov 2026 15:22:46 UTC
 Architectures: amd64 arm64
 Components: main
 Description: podman-ubuntu stable track for Ubuntu 24.04
@@ -32,8 +32,8 @@ SHA256:
  18f55e64f4a5805ba61a0a7e39126b72f729d732d48c99b6b0d336593ea396a0 157 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRMWXZoE312/GJdSRF8516xqrdYEwUCawuVYgAKCRB8516xqrdY
-E6WjAP9SA5lOIHw8Uu3gwfc2xFFAjxMs1+GbEFFeZJvn1xIOSAEAtPTfIdo7dJi3
-/O0g3PF+r15B3ktkxYcfPFXPXLr95w0=
-=jE8e
+iHUEARYKAB0WIQRMWXZoE312/GJdSRF8516xqrdYEwUCaw2UxgAKCRB8516xqrdY
+E8cAAQCVsI2XdwGVtassFF+GZxOZlTdU/SK6caaZlagdrdICtQEAoe4I3jjRHR3a
+T8q8n6wD0mJCi9lg00SpWjOBPPj4Ngc=
+=I/8d
 -----END PGP SIGNATURE-----

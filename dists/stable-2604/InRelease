@@ -5,7 +5,7 @@ Origin: podman-ubuntu
 Label: podman-ubuntu
 Suite: stable-2604
 Codename: stable-2604
-Date: Sun, 29 Nov 2026 03:00:50 UTC
+Date: Mon, 30 Nov 2026 15:22:46 UTC
 Architectures: amd64 arm64
 Components: main
 Description: podman-ubuntu stable track for Ubuntu 26.04
@@ -32,8 +32,8 @@ SHA256:
  587c19a2ac54eda89e12fd2483b0e1b900d2ae2853c8ebbc9e8edaeb139c4863 157 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRMWXZoE312/GJdSRF8516xqrdYEwUCawuVYgAKCRB8516xqrdY
-Eyp2AP9Q6b2JKQKYqOghSBf3G8v9fzcOWGYKaPbfglNtKeQ0EQD9Exdxwe+c/wgt
-HbESZzaQ/SfVA+HP9YtFO98YwXC6rAc=
-=oSpC
+iHUEARYKAB0WIQRMWXZoE312/GJdSRF8516xqrdYEwUCaw2UxgAKCRB8516xqrdY
+E4cEAQCB/wfAFom+K8+Y8mUVBc7l0iVk9gW8j/eH4ZmVoR/gnQEAyWwE9SdP6uUd
+PBi9U96AbZ41jTeJtiMppFik09YLJAU=
+=YnJT
 -----END PGP SIGNATURE-----

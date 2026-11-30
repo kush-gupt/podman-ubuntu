@@ -2,28 +2,28 @@ Origin: podman-ubuntu
 Label: podman-ubuntu
 Suite: nightly-2610
 Codename: nightly-2610
-Date: Sun, 29 Nov 2026 03:00:50 UTC
+Date: Mon, 30 Nov 2026 15:22:46 UTC
 Architectures: amd64 arm64
 Components: main
 Description: podman-ubuntu nightly track for Ubuntu 26.10
 MD5Sum:
- e1d3b07bd6775891a322e087da544544 1021 main/binary-amd64/Packages
- af43b8e10e8353e447ee838f69a34b45 651 main/binary-amd64/Packages.gz
+ 40fac99f5f2c6b53a35b27a64e2acb4c 1021 main/binary-amd64/Packages
+ fe2ecb549dbfc05517588109a74df1f5 645 main/binary-amd64/Packages.gz
  ba1101c465adec80210df92f9b5a4d81 159 main/binary-amd64/Release
- 543a210335afccb344e45a63e842a914 1021 main/binary-arm64/Packages
- 4fcdd468554bc800937e3218724314d5 648 main/binary-arm64/Packages.gz
+ c763edba29754213e3aace09fab55095 1021 main/binary-arm64/Packages
+ fb889117daeb7f34551ae579895c4874 650 main/binary-arm64/Packages.gz
  fb0db79ac44cc69c698595eb2648c280 159 main/binary-arm64/Release
 SHA1:
- 0caf3923cb863b25a6b6718eb32d1983b139e9f4 1021 main/binary-amd64/Packages
- 1dfff2525043a62b5401c7aa0e9a259f0eea33a3 651 main/binary-amd64/Packages.gz
+ 1c8a1fee276cb34107bb362f385cb91a2dd0da2c 1021 main/binary-amd64/Packages
+ ce9c5ecdc570353c6c821d4630cfb82d39268209 645 main/binary-amd64/Packages.gz
  efbb56b160b752c87520730baab8b4427179a228 159 main/binary-amd64/Release
- 8df56d2d30e4058b9c6cdd47653f2c1f698a5173 1021 main/binary-arm64/Packages
- c7d29da9a6b7f0ed23ad9f2cccb35fc7d9088964 648 main/binary-arm64/Packages.gz
+ dc1d8b421995face7ea4f9fb81f7aa3a95214aab 1021 main/binary-arm64/Packages
+ 99e6744978c7a80909bae8e1f7bb79553ee067c2 650 main/binary-arm64/Packages.gz
  e5f79597f024dc353caf13349c74d005d23aef98 159 main/binary-arm64/Release
 SHA256:
- 1736ef5dea6e77b5f41c8c9183b7f52fa302ddc53cb14eaa776ad4b89e983f27 1021 main/binary-amd64/Packages
- 5500604e41c2153b3d9c6a173de98147144d68b31265d95874f97ded903fc540 651 main/binary-amd64/Packages.gz
+ 6fa60becfb4c05c76f5cd18dcfabec3ae5ecca00452bb0417f74e72b65660811 1021 main/binary-amd64/Packages
+ d7bcf0224fdceba5958fc3dd1d96e149048c9948b95e52901bf670eb053b62b1 645 main/binary-amd64/Packages.gz
  67f8e4400c7ec1c24d3db6180ad2a75ae50a18171a51b9124f3a462e0b23061c 159 main/binary-amd64/Release
- c1295bd52227fd135a7d69ea89ad94fd7672dee78bdcecc68dce622df5e46221 1021 main/binary-arm64/Packages
- 63cbb27e630e2c03e1e488f1f558e5d40fb9a2311c7edb04f8ae4ed5c5d4b17f 648 main/binary-arm64/Packages.gz
+ f9089fc13d33e6e031fe05d4f6d4c582518255a0a83b7d35454c0d795d7bf6a3 1021 main/binary-arm64/Packages
+ 6cbeb80ccddbd244f2274efd4370b46d6dbb03e1aeac4ce20af16e175cce25e7 650 main/binary-arm64/Packages.gz
  e5a98c0e7912e981ddd8b6a9bc3a2900650bfe087cb1019cde2e9b33206441ed 159 main/binary-arm64/Release
