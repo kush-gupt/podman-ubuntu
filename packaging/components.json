@@ -18,8 +18,8 @@
     "crun": "1.31",
     "go": "1.26.1",
     "netavark": "1.16.0",
-    "passt": "20261127",
-    "passt_sha": "15980a90f9a60e6ae9a3865bb85d20a3d8379deb",
+    "passt": "20261130",
+    "passt_sha": "bb42edcc223ad40ee642004f83d2a62ebb47ae0b",
     "podman": "5.8.11",
     "rust": "1.85.0"
   },
@@ -114,8 +114,8 @@
     "crun": "1.31",
     "go": "1.26.1",
     "netavark": "2.1.0",
-    "passt": "20261127",
-    "passt_sha": "15980a90f9a60e6ae9a3865bb85d20a3d8379deb",
+    "passt": "20261130",
+    "passt_sha": "bb42edcc223ad40ee642004f83d2a62ebb47ae0b",
     "podman": "6.2.1",
     "rust": "1.88.0"
   },
