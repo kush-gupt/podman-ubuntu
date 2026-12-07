@@ -5,7 +5,7 @@ Origin: podman-ubuntu
 Label: podman-ubuntu
 Suite: stable-2204
 Codename: stable-2204
-Date: Mon, 30 Nov 2026 15:22:46 UTC
+Date: Mon, 07 Dec 2026 14:58:06 UTC
 Architectures: amd64 arm64
 Components: main
 Description: podman-ubuntu stable track for Ubuntu 22.04
@@ -32,8 +32,8 @@ SHA256:
  c34e7cdf11a9c449a7f8f0ffa66892cf06438ed576d1c58288d368997d9d2098 157 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRMWXZoE312/GJdSRF8516xqrdYEwUCaw2UxgAKCRB8516xqrdY
-E9iqAP9SKkMqu5QfIadKVaCQAE0Y2HLLsA92Nt65liBuGh5UMgD9FPEjHLzd1AI9
-1S7RV0f2UUPyo4KPXNHgaULaCBedKg0=
-=f7/L
+iHUEARYKAB0WIQRMWXZoE312/GJdSRF8516xqrdYEwUCaxbJfgAKCRB8516xqrdY
+E0qeAPsFXcVmDe6WqfTxYdkBD3c21msL9Uw6zsE8Utn+/5ow9gEAz8QTGt3JXP9q
+2y5j1oyxIqMZZurj2s08Uda3Fpm81A4=
+=0C3u
 -----END PGP SIGNATURE-----
