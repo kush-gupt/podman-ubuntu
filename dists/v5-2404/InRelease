@@ -5,7 +5,7 @@ Origin: podman-ubuntu
 Label: podman-ubuntu
 Suite: v5-2404
 Codename: v5-2404
-Date: Mon, 07 Dec 2026 14:58:06 UTC
+Date: Mon, 14 Dec 2026 20:42:07 UTC
 Architectures: amd64 arm64
 Components: main
 Description: podman-ubuntu v5 track for Ubuntu 24.04
@@ -32,8 +32,8 @@ SHA256:
  568e44d8f9f17827fa2e75f6ced4015d7d5a06065a6c8c8c31f444065bdb40fe 149 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRMWXZoE312/GJdSRF8516xqrdYEwUCaxbJfgAKCRB8516xqrdY
-E9BVAQDnJj8LdqUZcsPnrWPXHXQ2i0lnMATEgbLnMiD1+1TfEQD+LKOgpG8Uvu+y
-ap4XgPcHn4R6FvaIgI9hMBFYDaPtsgw=
-=yXaQ
+iHUEARYKAB0WIQRMWXZoE312/GJdSRF8516xqrdYEwUCayBUnwAKCRB8516xqrdY
+E70sAQDdz3QuhbW7KNQTM3mB7qCPGO6xastPaX3+9EcjPrGQIQD8DV+K4xN/mJum
+R5/qqnWV0QsIGJPvlnImjxu1R9FuYQ8=
+=S+y0
 -----END PGP SIGNATURE-----

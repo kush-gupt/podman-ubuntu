@@ -2,7 +2,7 @@ Origin: podman-ubuntu
 Label: podman-ubuntu
 Suite: v5-2604
 Codename: v5-2604
-Date: Mon, 07 Dec 2026 14:58:06 UTC
+Date: Mon, 14 Dec 2026 20:42:07 UTC
 Architectures: amd64 arm64
 Components: main
 Description: podman-ubuntu v5 track for Ubuntu 26.04
