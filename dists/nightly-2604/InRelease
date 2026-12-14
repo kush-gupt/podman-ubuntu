@@ -5,7 +5,7 @@ Origin: podman-ubuntu
 Label: podman-ubuntu
 Suite: nightly-2604
 Codename: nightly-2604
-Date: Mon, 14 Dec 2026 20:42:07 UTC
+Date: Mon, 14 Dec 2026 20:45:19 UTC
 Architectures: amd64 arm64
 Components: main
 Description: podman-ubuntu nightly track for Ubuntu 26.04
@@ -32,8 +32,8 @@ SHA256:
  7c8c34f0c5a59c7fd07ccc596eb0b97479755397dc21afad0572d78a2a77b919 159 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRMWXZoE312/GJdSRF8516xqrdYEwUCayBUnwAKCRB8516xqrdY
-E7jKAQD4NVPtnynX+EoN+KyG9DLKr+RIqEQplexIuC4UJcJDVQEA7a8xQPJIKaqa
-mO1+gdi+g+mAQSzypr/9ciYS0XTfXgg=
-=qSU7
+iHUEARYKAB0WIQRMWXZoE312/GJdSRF8516xqrdYEwUCayBVXwAKCRB8516xqrdY
+E3x+AQD0l5DSH2g+CTW0O48NegdAtEN0RBaF05T++lMiUA6lwgD/ar4gm1WzDkYX
+QlFr/NY1jUSLeVaNXf+T/k76G+wUDwo=
+=ytoY
 -----END PGP SIGNATURE-----
