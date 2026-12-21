@@ -1,17 +1,17 @@
 Package: podman
-Version: 7.0.0~git20261214.85ad1ea-1~jammy
+Version: 7.0.0~git20261221.66b0e40-1~jammy
 Architecture: amd64
 Maintainer: Kush Gupta <kushalgupta@gmail.com>
-Installed-Size: 83460
+Installed-Size: 83888
 Depends: libc6 (>= 2.34), libgpgme11 (>= 1.5.0), libseccomp2 (>= 2.5.0), conmon (>= 2.0), crun | runc, netavark
 Recommends: containers-common
 Priority: optional
 Section: admin
-Filename: pool/main/p/podman/podman_7.0.0~git20261214.85ad1ea-1~jammy_amd64.deb
-Size: 25908450
-SHA256: 77919429b935edfa2c0e08808e1a156900565ab2a0e75f61ef4c9ba6876f4ba1
-SHA1: 9caaa2ec9a582e691836c8bacad2da95af913058
-MD5sum: 1d2fcecbbe89a35e100466a9bacba42e
+Filename: pool/main/p/podman/podman_7.0.0~git20261221.66b0e40-1~jammy_amd64.deb
+Size: 26081830
+SHA256: cd33269c87f3bdee705c2804aed4b0b8bd1d1f5b124ef593394961bb5571fa0d
+SHA1: 67b81cb7fe961c8422efeb5befec023bf49afd12
+MD5sum: 74cfb19c501e88239dda2c1d84527c28
 Description: daemonless container engine for managing OCI containers
  Podman manages pods, containers, and container images without requiring a
  central daemon. It provides a Docker-compatible command line interface and
