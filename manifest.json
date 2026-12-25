@@ -101,6 +101,9 @@
       },
       "20261127": {
         "packaging_sha": "e5738bd60f51ec0e7b3b0bb894218420e75e"
+      },
+      "20261223": {
+        "packaging_sha": "e5738bd60f51ec0e7b3b0bb894218420e75e"
       }
     },
     "aardvark-dns": {
@@ -127,6 +130,9 @@
         "packaging_sha": "348de0cd2170ec0e7b3b0bb84f30cdc2f9ab"
       },
       "1.31": {
+        "packaging_sha": "348de0cd2170ec0e7b3b0bb894218420e75e"
+      },
+      "1.32": {
         "packaging_sha": "348de0cd2170ec0e7b3b0bb894218420e75e"
       }
     },

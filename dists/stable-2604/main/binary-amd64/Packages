@@ -52,18 +52,18 @@ Description: shared configuration for the containers ecosystem
  storage.conf, seccomp.json) shared by Podman, Buildah, and Skopeo.
 
 Package: crun
-Version: 1.31-1~resolute
+Version: 1.32-1~resolute
 Architecture: amd64
 Maintainer: Kush Gupta <kushalgupta@gmail.com>
-Installed-Size: 2319
+Installed-Size: 2399
 Depends: libc6 (>= 2.38), libcap2 (>= 1:2.10), libjson-c5 (>= 0.15), libseccomp2 (>= 2.6.0), libsystemd0 (>= 246)
 Priority: optional
 Section: admin
-Filename: pool/main/c/crun/crun_1.31-1~resolute_amd64.deb
-Size: 541328
-SHA256: 1f4e202776f4e09d8b0218daac0ebe05ddb4600f1b47e196ae76aec6816dd671
-SHA1: e554208b86a207aca3d21b17a90f4df51271c18d
-MD5sum: ef68d1b2059694fcdd961af9ae25024d
+Filename: pool/main/c/crun/crun_1.32-1~resolute_amd64.deb
+Size: 564180
+SHA256: 852ec80e977d304477635e62dbc35474ec47ae51c82692a6f676cd2b8695b1f1
+SHA1: 37d48ba0e89665083926586623a894c1604461c1
+MD5sum: ea0fe9477bf839ba54896bd507ef0450
 Description: fast and lightweight OCI runtime written in C
  crun is a fast and low-memory-footprint OCI container runtime, fully
  written in C. It is the default runtime used by the podman-ubuntu stack.
@@ -86,18 +86,18 @@ Description: OCI container network stack
  replacing CNI. Required by Podman 6.
 
 Package: passt
-Version: 20261127-1~resolute
+Version: 20261223-1~resolute
 Architecture: amd64
 Maintainer: Kush Gupta <kushalgupta@gmail.com>
-Installed-Size: 972
+Installed-Size: 982
 Depends: libc6 (>= 2.42)
 Priority: optional
 Section: admin
-Filename: pool/main/p/passt/passt_20261127-1~resolute_amd64.deb
-Size: 387736
-SHA256: 3394e7e71bc545c4d2488310f30a5f4356e6326103da6992b9af0adf6faa3990
-SHA1: 4fb7c409753a596a2e5cc193c894a1b5572a892e
-MD5sum: 20272085908bd486de6f5ef57fd47a59
+Filename: pool/main/p/passt/passt_20261223-1~resolute_amd64.deb
+Size: 393300
+SHA256: 47568d9da753a215fb7a0eb37feb4937c65951f18badab469706196478ba36a3
+SHA1: 5cf7a56f3a07ea89dd4a7447e832d2034ba27643
+MD5sum: c0def469b3a247ee3b5620b1127b7677
 Description: user-mode networking daemons for rootless containers
  passt and pasta provide user-mode networking for rootless containers and
  virtual machines. pasta is the default rootless networking backend for

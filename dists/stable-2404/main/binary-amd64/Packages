@@ -52,18 +52,18 @@ Description: shared configuration for the containers ecosystem
  storage.conf, seccomp.json) shared by Podman, Buildah, and Skopeo.
 
 Package: crun
-Version: 1.31-1~noble
+Version: 1.32-1~noble
 Architecture: amd64
 Maintainer: Kush Gupta <kushalgupta@gmail.com>
-Installed-Size: 2307
+Installed-Size: 2385
 Depends: libc6 (>= 2.38), libcap2 (>= 1:2.10), libjson-c5 (>= 0.15), libseccomp2 (>= 2.3.0), libsystemd0 (>= 246)
 Priority: optional
 Section: admin
-Filename: pool/main/c/crun/crun_1.31-1~noble_amd64.deb
-Size: 541246
-SHA256: 3534a99756828b6ff8bd5f988d2b02a340181899bc9b49895942657ed85c18cc
-SHA1: b799dbfb9a5f75c5da5d66115e061642f16c0aae
-MD5sum: 6aacb2dbb7a07e1a674112109e4a7503
+Filename: pool/main/c/crun/crun_1.32-1~noble_amd64.deb
+Size: 563452
+SHA256: efe96b4cde3ce04448599acebd47fb862c5c6113a1701fcb5ca5923a05643b0d
+SHA1: 72b1e301bf59d4ab6096842e241e3004bfecd41e
+MD5sum: 27c69f0e431969af304e555a2234ba32
 Description: fast and lightweight OCI runtime written in C
  crun is a fast and low-memory-footprint OCI container runtime, fully
  written in C. It is the default runtime used by the podman-ubuntu stack.
@@ -86,18 +86,18 @@ Description: OCI container network stack
  replacing CNI. Required by Podman 6.
 
 Package: passt
-Version: 20261127-1~noble
+Version: 20261223-1~noble
 Architecture: amd64
 Maintainer: Kush Gupta <kushalgupta@gmail.com>
-Installed-Size: 959
+Installed-Size: 976
 Depends: libc6 (>= 2.38)
 Priority: optional
 Section: admin
-Filename: pool/main/p/passt/passt_20261127-1~noble_amd64.deb
-Size: 384166
-SHA256: cb613017ba5ffd4dc2fff9d3552198f087724473efeeb0c98ccf84b4fa56486d
-SHA1: 2ade0255c51231739168b1f94c54021a90a65a5f
-MD5sum: 33f7415f6302ac09a08bd54d3080ad2a
+Filename: pool/main/p/passt/passt_20261223-1~noble_amd64.deb
+Size: 391616
+SHA256: c76a958b991f173623be22596cf1b02f9356cb30494a2a3beb413acbbc20f9f0
+SHA1: a2dd8f80e7946d8c7cba8a61925e9846315a20ad
+MD5sum: b5f6ed98317ca7a5c47d90c491bfd37c
 Description: user-mode networking daemons for rootless containers
  passt and pasta provide user-mode networking for rootless containers and
  virtual machines. pasta is the default rootless networking backend for

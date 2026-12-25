@@ -5,7 +5,7 @@ Origin: podman-ubuntu
 Label: podman-ubuntu
 Suite: nightly-2404
 Codename: nightly-2404
-Date: Mon, 21 Dec 2026 11:44:46 UTC
+Date: Fri, 25 Dec 2026 19:39:49 UTC
 Architectures: amd64 arm64
 Components: main
 Description: podman-ubuntu nightly track for Ubuntu 24.04
@@ -32,8 +32,8 @@ SHA256:
  fde08ba6b7a43eca14f5fe06d1c676886a03777b9c8a2d29e70951144bedd63e 159 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRMWXZoE312/GJdSRF8516xqrdYEwUCaykRLgAKCRB8516xqrdY
-E0ZEAP9xkAz31kw4YrWvVB+AcOZjfP2Gue6hHTC04Ijr3+tVewD+IG/iBfSHRJiP
-X7+EMtl0ZrJKqyWGxr06cmaoqdS0qwQ=
-=n5xm
+iHUEARYKAB0WIQRMWXZoE312/GJdSRF8516xqrdYEwUCay7GhQAKCRB8516xqrdY
+E6WiAQCcK1iBNnZrI7P0VTtLI8BaNkuu7wquFc/JhEdJTOa0eAEAlS+ArIg9/ncC
+PNnA+niDd7nMAGyK3irARPGhM0XDFwU=
+=vVKZ
 -----END PGP SIGNATURE-----
