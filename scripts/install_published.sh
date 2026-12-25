@@ -106,8 +106,27 @@ fi
 
 INSTALLED="$(dpkg-query -W -f='${Version}' podman)"
 if [ "$INSTALLED" != "$PUBLISHED" ]; then
-  echo "ERROR: installed podman $INSTALLED, live $SUITE index serves $PUBLISHED" >&2
-  exit 1
+  # Pages deploys are not atomic across files or CDN edges: apt reads
+  # Packages.gz while index_podman_version reads the plain Packages
+  # file, and for a few minutes after a publish the two can come from
+  # different deployments. Nightly 2026-12-21 (run 50792013275,
+  # verify-published 26.04/arm64) installed the new nightly from the
+  # fresh index, then failed this check because the plain-Packages
+  # read still served the Dec 7 snapshot. Re-read the index for a
+  # few minutes and accept as soon as it agrees with what apt
+  # installed; fail only if it never converges.
+  for i in $(seq 1 15); do
+    sleep 20
+    PUBLISHED="$(index_podman_version "$SUITE")"
+    if [ "$PUBLISHED" = "$INSTALLED" ]; then
+      echo "live $SUITE index caught up: serves podman $INSTALLED"
+      break
+    fi
+    if [ "$i" = "15" ]; then
+      echo "ERROR: installed podman $INSTALLED, live $SUITE index serves $PUBLISHED" >&2
+      exit 1
+    fi
+  done
 fi
 echo "$INSTALLED" > /tmp/podman-before.txt
 podman --version
