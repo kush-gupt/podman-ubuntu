@@ -138,11 +138,24 @@ jobs:
           APT_SIGNING_SUBKEY: ${{ secrets.APT_SIGNING_SUBKEY }}
           TRACKS: nightly
         run: python3 scripts/publish_repo.py
+      # Per-attempt artifact name: deploy-pages refuses to deploy when
+      # more than one artifact matches its name, and a rerun (the
+      # ci-failure-alert workflow reruns failed jobs automatically)
+      # uploads a second artifact alongside the first attempt's. The
+      # Dec 14, 2026 nightly died exactly this way (issue #45):
+      # attempt 1's deploy hit a GitHub API transient, the rerun
+      # uploaded a second "github-pages" artifact, and deploy-pages
+      # failed with "Multiple artifacts named github-pages". A unique
+      # name per attempt keeps reruns deployable; the upload action's
+      # default 1-day retention keeps stale attempts from piling up.
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: apt-repo-publish
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
 
   # Same idea as orchestrate's verify-published: test what users
   # actually consume (the live Pages repo), not the local artifacts.
