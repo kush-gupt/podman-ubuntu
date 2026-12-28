@@ -2,7 +2,7 @@ Origin: podman-ubuntu
 Label: podman-ubuntu
 Suite: stable-2204
 Codename: stable-2204
-Date: Fri, 25 Dec 2026 19:39:49 UTC
+Date: Mon, 28 Dec 2026 13:02:35 UTC
 Architectures: amd64 arm64
 Components: main
 Description: podman-ubuntu stable track for Ubuntu 22.04

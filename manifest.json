@@ -70,6 +70,9 @@
       },
       "7.0.0~git20261221.66b0e40": {
         "packaging_sha": "f515e62af9b2ec0e7b3b0bb894218420e75e"
+      },
+      "7.0.0~git20261228.61d45a5": {
+        "packaging_sha": "f515e62af9b2ec0e7b3b0bb894218420e75e"
       }
     },
     "containers-common": {

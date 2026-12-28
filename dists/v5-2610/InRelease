@@ -5,7 +5,7 @@ Origin: podman-ubuntu
 Label: podman-ubuntu
 Suite: v5-2610
 Codename: v5-2610
-Date: Fri, 25 Dec 2026 19:39:49 UTC
+Date: Mon, 28 Dec 2026 13:02:36 UTC
 Architectures: amd64 arm64
 Components: main
 Description: podman-ubuntu v5 track for Ubuntu 26.10
@@ -32,8 +32,8 @@ SHA256:
  887312cd74da32d08ac216393f2999727daaeab143ca1a515bcd8a239e82f080 149 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRMWXZoE312/GJdSRF8516xqrdYEwUCay7GhQAKCRB8516xqrdY
-E1gxAP9/GrVKgyRzwODlAGmU4BEihwQXWFMPvE6QkaDI6JR7wwD+Pxoc5BuCJWu6
-GxsCYNnerDN38mE2EUNoMRLfgcN+Fww=
-=mC+V
+iHUEARYKAB0WIQRMWXZoE312/GJdSRF8516xqrdYEwUCazJd7AAKCRB8516xqrdY
+ExqjAQDXCOKihL7NrEV0hGNKhNu6pkxkNGaFQKfzZRcU+Qc3KgD9HmuWlZcTz6ER
+OSSrnfUsGPiCNPzX6BHdu+5Ovodu6w4=
+=hrVM
 -----END PGP SIGNATURE-----
